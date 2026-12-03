@@ -476,6 +476,73 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundSystem.MaterialTypeComponent
   materialType: 1
+--- !u!1 &3463366827633491365
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5190826609284965177}
+  - component: {fileID: 4287371582675076450}
+  - component: {fileID: 3014041084629922509}
+  m_Layer: 11
+  m_Name: BoundingBox_1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5190826609284965177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3463366827633491365}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -17, y: 0.14, z: 8.28}
+  m_LocalScale: {x: 21.7, y: 6.7, z: 25.8}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2775803522838026517}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4287371582675076450
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3463366827633491365}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3014041084629922509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3463366827633491365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6a2e69fb83e4de4a0dbe5fdbcac666b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Timers.BoundingBox
+  composite: {fileID: 1121097929909530324}
 --- !u!1 &3505078033166306969
 GameObject:
   m_ObjectHideFlags: 0
@@ -644,6 +711,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 2775803522838026517}
   - {fileID: 8536572171167591881}
   - {fileID: 9092557541176766394}
   - {fileID: 396950650945399769}
@@ -688,7 +756,6 @@ Transform:
   - {fileID: 2616652013902957129}
   - {fileID: 202978169518481164}
   - {fileID: 6162936275091168941}
-  - {fileID: 2775803522838026517}
   - {fileID: 971184167248152130}
   - {fileID: 4631455513141971875}
   - {fileID: 2824188730852375953}
@@ -751,6 +818,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Timers.CompositeBoundingBox
   boundingBoxes:
   - {fileID: 6283915196308038592}
+  - {fileID: 3014041084629922509}
   mapSection: {fileID: 8706687949319230606}
 --- !u!1 &3815014647787514328
 GameObject:
@@ -1206,6 +1274,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2445385987950474688}
+  - {fileID: 5190826609284965177}
   m_Father: {fileID: 6536856553041951508}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7560782784696625320
@@ -2852,7 +2921,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Root.SpawnSingleItem
   item: {fileID: 11400000, guid: 5b39de8ecde64cffa8ab40cd18e4d1e9, type: 2}
-  mapSection: {fileID: 0}
+  mapSection: {fileID: 8706687949319230606}
   disablePhysics: 0
 --- !u!1001 &165118261704544000
 PrefabInstance:
