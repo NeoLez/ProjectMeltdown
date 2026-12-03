@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 6207151083714859781}
   - component: {fileID: 1835245646890320954}
   - component: {fileID: 5890355197187879620}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Trash
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -177,6 +177,7 @@ MonoBehaviour:
   pool: {fileID: 11400000, guid: 8c25b1368675bfc5095f7042f57ca9b0, type: 2}
   minAmountOfItemsToGenerate: 0
   maxAmountOfItemsToGenerate: 1
+  mapSection: {fileID: 0}
 --- !u!114 &5890355197187879620
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189,3 +190,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5da31bcfd2f945f7b39d21fc76a4b622, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Root.InteractableInventory
+  _meshList: []
+  shakeDuration: 0.4
+  shakeMagnitude: 0.06
